@@ -1,0 +1,21 @@
+class Demo{
+    void demo( ){
+        int [] scores ={ 80,90,85};
+        try{
+            int x = scores[2];
+        }
+        catch(ArrayIndexOutOfBoundsException e){
+            System.out.println("Index Out Of Bound ");
+        }
+        finally{
+            System.out.println(" Code Has Executed ");
+        }
+    }
+}
+
+class GFG{
+    public static void main(String[] args){
+        Demo d =new Demo();
+        d.demo();
+    }
+}
